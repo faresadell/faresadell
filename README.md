@@ -1,15 +1,23 @@
-<a href="https://www.faresadel.me/"><picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/profile-m.svg?v=6"><img src="https://www.faresadel.me/github/live/profile.svg?v=6" width="100%" alt="Fares Adel. SOC analyst and DFIR, founder of Ravnir and Null P0inter. Live GitHub numbers and languages."></picture></a>
+<a href="https://www.faresadel.me/"><picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/top-m.svg?v=7"><img src="https://www.faresadel.me/github/live/top.svg?v=7" width="100%" alt="Fares Adel. SOC analyst and DFIR, intern at Tech Biz Security, founder of Ravnir and Null P0inter, open to SOC and DFIR roles."></picture></a>
 
 <p align="center">
-<a href="https://www.faresadel.me/"><img src="https://www.faresadel.me/github/t-site.svg?v=6" width="136" alt="Website"></a>
-<a href="https://www.linkedin.com/in/fares-adell2007"><img src="https://www.faresadel.me/github/t-linkedin.svg?v=6" width="136" alt="LinkedIn"></a>
-<a href="https://www.faresadel.me/cv.pdf"><img src="https://www.faresadel.me/github/t-cv.svg?v=6" width="136" alt="CV"></a>
-<a href="mailto:faressec1@gmail.com"><img src="https://www.faresadel.me/github/t-email.svg?v=6" width="136" alt="Email"></a>
+<a href="https://www.faresadel.me/"><img src="https://www.faresadel.me/github/t-site.svg?v=7" width="136" alt="Website"></a>
+<a href="https://www.linkedin.com/in/fares-adell2007"><img src="https://www.faresadel.me/github/t-linkedin.svg?v=7" width="136" alt="LinkedIn"></a>
+<a href="https://www.faresadel.me/cv.pdf"><img src="https://www.faresadel.me/github/t-cv.svg?v=7" width="136" alt="CV"></a>
+<a href="mailto:faressec1@gmail.com"><img src="https://www.faresadel.me/github/t-email.svg?v=7" width="136" alt="Email"></a>
 <br>
-<a href="https://profile.hackthebox.com/profile/01a130a8-82c9-7068-8a14-eeb254ded6ad"><img src="https://www.faresadel.me/github/t-htb.svg?v=6" width="136" alt="Hack The Box"></a>
-<a href="https://medium.com/@faresadell2392007"><img src="https://www.faresadel.me/github/t-medium.svg?v=6" width="136" alt="Medium"></a>
-<a href="https://youtube.com/@fares_sec"><img src="https://www.faresadel.me/github/t-youtube.svg?v=6" width="136" alt="YouTube"></a>
-<a href="https://www.instagram.com/fares__sec"><img src="https://www.faresadel.me/github/t-instagram.svg?v=6" width="136" alt="Instagram"></a>
+<a href="https://profile.hackthebox.com/profile/01a130a8-82c9-7068-8a14-eeb254ded6ad"><img src="https://www.faresadel.me/github/t-htb.svg?v=7" width="136" alt="Hack The Box"></a>
+<a href="https://medium.com/@faresadell2392007"><img src="https://www.faresadel.me/github/t-medium.svg?v=7" width="136" alt="Medium"></a>
+<a href="https://youtube.com/@fares_sec"><img src="https://www.faresadel.me/github/t-youtube.svg?v=7" width="136" alt="YouTube"></a>
+<a href="https://www.instagram.com/fares__sec"><img src="https://www.faresadel.me/github/t-instagram.svg?v=7" width="136" alt="Instagram"></a>
 </p>
 
-<picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/hunt-m.svg?v=6"><img src="https://www.faresadel.me/github/live/hunt.svg?v=6" width="100%" alt="Contribution calendar"></picture>
+<a href="https://www.faresadel.me/#About"><picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/about-m.svg?v=7"><img src="https://www.faresadel.me/github/live/about.svg?v=7" width="100%" alt="About: I read logs and triage alerts, rebuild attacks, and build security tools. Live GitHub numbers."></picture></a>
+
+<a href="https://www.faresadel.me/#Projects"><picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/work-m.svg?v=7"><img src="https://www.faresadel.me/github/live/work.svg?v=7" width="100%" alt="Projects: Ravnir, Hisn, Null P0inter, CyberQuest, CodeAlpha, Security Center"></picture></a>
+
+<picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/stack-m.svg?v=7"><img src="https://www.faresadel.me/github/live/stack.svg?v=7" width="100%" alt="Tools and languages: Splunk, Wazuh, Sigma, Suricata, Volatility 3, KAPE, Wireshark, Python, TypeScript"></picture>
+
+<a href="https://www.faresadel.me/#Certificates"><picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/certs-m.svg?v=7"><img src="https://www.faresadel.me/github/live/certs.svg?v=7" width="100%" alt="Certificates: C3SA, Blue Team Fundamentals, Threat Intelligence Analyst, SOC Level 1"></picture></a>
+
+<picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/hunt-m.svg?v=7"><img src="https://www.faresadel.me/github/live/hunt.svg?v=7" width="100%" alt="Contribution calendar"></picture>
