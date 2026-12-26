@@ -1,25 +1,32 @@
-<a href="https://www.faresadel.me/"><picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/hero-m.svg"><img src="https://www.faresadel.me/github/hero.svg" width="100%" alt="Fares Adel, SOC analyst and digital forensics. Founder of Ravnir and Null P0inter Academy."></picture></a>
+<a href="https://www.faresadel.me/"><picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/banner-m.svg"><img src="https://www.faresadel.me/github/banner.svg" width="100%" alt="Fares Adel. SOC analyst, digital forensics, incident response, threat hunting."></picture></a>
 
-<a href="https://www.faresadel.me/"><img src="https://www.faresadel.me/github/b-site.svg" width="24%" alt="My website"></a>
-<a href="https://www.linkedin.com/in/fares-adell2007"><img src="https://www.faresadel.me/github/b-linkedin.svg" width="24%" alt="LinkedIn"></a>
-<a href="https://www.faresadel.me/cv.pdf"><img src="https://www.faresadel.me/github/b-cv.svg" width="24%" alt="View CV"></a>
-<a href="mailto:faressec1@gmail.com"><img src="https://www.faresadel.me/github/b-email.svg" width="24%" alt="Email me"></a>
+<p align="center">
+<a href="https://www.faresadel.me/"><img src="https://www.faresadel.me/github/b-site.svg" height="36" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/fares-adell2007"><img src="https://www.faresadel.me/github/b-linkedin.svg" height="36" alt="LinkedIn"></a>
+<a href="https://www.faresadel.me/cv.pdf"><img src="https://www.faresadel.me/github/b-cv.svg" height="36" alt="My CV"></a>
+<a href="mailto:faressec1@gmail.com"><img src="https://www.faresadel.me/github/b-email.svg" height="36" alt="Email"></a>
+<a href="https://profile.hackthebox.com/profile/01a130a8-82c9-7068-8a14-eeb254ded6ad"><img src="https://www.faresadel.me/github/b-htb.svg" height="36" alt="Hack The Box"></a>
+<a href="https://medium.com/@faresadell2392007"><img src="https://www.faresadel.me/github/b-medium.svg" height="36" alt="Medium"></a>
+<a href="https://youtube.com/@fares_sec"><img src="https://www.faresadel.me/github/b-youtube.svg" height="36" alt="YouTube"></a>
+<a href="https://www.instagram.com/fares__sec"><img src="https://www.faresadel.me/github/b-instagram.svg" height="36" alt="Instagram"></a>
+</p>
 
-I work on the defending side of cybersecurity: I triage alerts, follow suspicious activity through the logs, and turn scattered evidence into a clear account of how an attack happened. I'm open to **SOC analyst** and **DFIR** roles.
+## 🎯 About me
 
-<picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/story-m.svg"><img src="https://www.faresadel.me/github/story.svg" width="100%" alt="Read the logs, find the attack, prove what happened."></picture>
+<picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/about-m.svg"><img src="https://www.faresadel.me/github/about.svg" width="100%" alt="SOC analyst and DFIR. Intern at Tech Biz Security. Founder of Ravnir and Null P0inter Academy. Open to SOC and DFIR roles."></picture>
 
-### What I built
+## 🛠️ Tech stack
 
-<a href="https://www.faresadel.me/project/ravnir"><img src="https://www.faresadel.me/github/p-ravnir.svg" width="49%" alt="Ravnir, security platform"></a>
-<a href="https://www.faresadel.me/project/cyberquest"><img src="https://www.faresadel.me/github/p-cyberquest.svg" width="49%" alt="CyberQuest, learning platform"></a>
-<a href="https://www.faresadel.me/project/orchestration-security-center"><img src="https://www.faresadel.me/github/p-osc.svg" width="49%" alt="Orchestration Security Center"></a>
-<a href="https://www.faresadel.me/project/null-p0inter-academy"><img src="https://www.faresadel.me/github/p-nullpointer.svg" width="49%" alt="Null P0inter Academy"></a>
-<a href="https://www.faresadel.me/project/codealpha-security-tasks"><img src="https://www.faresadel.me/github/p-codealpha.svg" width="49%" alt="Suricata detection and code review"></a>
-<a href="https://www.faresadel.me/project/saqr"><img src="https://www.faresadel.me/github/p-saqr.svg" width="49%" alt="SAQR, delivery platform"></a>
+<picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/stack-m.svg"><img src="https://www.faresadel.me/github/stack.svg" width="100%" alt="Splunk, Elastic, Wazuh, Sysmon, Sigma, Volatility 3, Autopsy, KAPE, Wireshark, Suricata, Python, Docker and more"></picture>
 
-### Tools I work with
+## 📊 GitHub activity
 
-<picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/tools-m.svg"><img src="https://www.faresadel.me/github/tools.svg" width="100%" alt="Splunk, Wazuh, Elastic Security, Sysmon, Sigma, Volatility 3, Autopsy, KAPE, Wireshark, Suricata and more"></picture>
+<picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/activity-m.svg"><img src="https://www.faresadel.me/github/live/activity.svg" width="100%" alt="GitHub contributions in the last year"></picture>
 
-<picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/numbers-m.svg"><img src="https://www.faresadel.me/github/numbers.svg" width="100%" alt="Top 1% on TryHackMe, 20 certificates, 15 Suricata rules written, 9 projects built"></picture>
+<picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/hunt-m.svg"><img src="https://www.faresadel.me/github/live/hunt.svg" width="100%" alt="Contribution calendar"></picture>
+
+## 🏆 Achievements
+
+<picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/medals-m.svg"><img src="https://www.faresadel.me/github/medals.svg" width="100%" alt="Top 1% on TryHackMe, SOC Level 1, Certified Blue Team Fundamentals, C3SA, Threat Intelligence Analyst, 20 certificates"></picture>
+
+<picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/quote-m.svg"><img src="https://www.faresadel.me/github/quote.svg" width="100%" alt="Every log tells a story. The job is to read it before the attacker finishes theirs."></picture>
