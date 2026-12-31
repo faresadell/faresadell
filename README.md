@@ -1,5 +1,7 @@
 <a href="https://www.faresadel.me/"><picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/top-m.svg?v=7"><img src="https://www.faresadel.me/github/live/top.svg?v=7" width="100%" alt="Fares Adel. SOC analyst and DFIR, intern at Tech Biz Security, founder of Ravnir and Null P0inter, open to SOC and DFIR roles."></picture></a>
 
+<p align="center"><a href="https://www.faresadel.me/"><strong>Fares Adel · فارس عادل</strong></a> · Founder of <a href="https://www.ravnir.org/">Ravnir</a> · Cybersecurity analyst in Egypt<br>Digital forensics and incident response (DFIR) · <a href="https://www.faresadel.me/project/ravnir">Ravnir project overview</a></p>
+
 <p align="center">
 <a href="https://www.faresadel.me/"><img src="https://www.faresadel.me/github/t-site.svg?v=7" width="136" alt="Website"></a>
 <a href="https://www.linkedin.com/in/fares-adell2007"><img src="https://www.faresadel.me/github/t-linkedin.svg?v=7" width="136" alt="LinkedIn"></a>
