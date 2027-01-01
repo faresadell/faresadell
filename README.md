@@ -4,7 +4,8 @@
   <a href="https://www.faresadel.me/"><strong>Fares Adel · فارس عادل</strong></a><br>
   <strong>Founder @ <a href="https://www.ravnir.org/">Ravnir</a> | SOC Analyst</strong><br>
   <a href="https://www.faresadel.me/project/ravnir">Evidence-First Digital Forensics &amp; Incident Response</a><br>
-  Threat Hunting · Malware Analysis · DEPI &amp; NTI · CTFs
+  Threat Hunting · Malware Analysis · DEPI &amp; NTI · CTFs<br>
+  <a href="https://www.faresadel.me/ar">نبذة بالعربية</a> · <a href="https://www.faresadel.me/writing">Field notes</a> · <a href="https://www.faresadel.me/videos">Video guides</a> · <a href="https://www.faresadel.me/press">Media &amp; Press</a>
 </p>
 
 <p align="center">
