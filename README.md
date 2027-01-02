@@ -24,6 +24,15 @@
 
 <a href="https://www.faresadel.me/#Projects"><picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/work-m.svg?v=7"><img src="https://www.faresadel.me/github/live/work.svg?v=7" width="100%" alt="Projects: Ravnir, Hisn, Null P0inter, CyberQuest, CodeAlpha, Security Center"></picture></a>
 
+<h3 align="center">Ravnir field notes</h3>
+
+<p align="center">
+  <a href="https://www.faresadel.me/writing/why-i-built-ravnir">Why I built Ravnir</a> ·
+  <a href="https://www.faresadel.me/writing/soc-analyst-to-founder">From SOC analyst to founder</a><br>
+  <a href="https://www.faresadel.me/writing/inside-ravnir">Investigating a sign-in alert</a> ·
+  <a href="https://www.faresadel.me/writing/evidence-first-dfir">Designing for evidence review</a>
+</p>
+
 <picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/stack-m.svg?v=7"><img src="https://www.faresadel.me/github/live/stack.svg?v=7" width="100%" alt="Tools and languages: Splunk, Wazuh, Sigma, Suricata, Volatility 3, KAPE, Wireshark, Python, TypeScript"></picture>
 
 <a href="https://www.faresadel.me/#Certificates"><picture><source media="(max-width: 600px)" srcset="https://www.faresadel.me/github/live/certs-m.svg?v=7"><img src="https://www.faresadel.me/github/live/certs.svg?v=7" width="100%" alt="Certificates: C3SA, Blue Team Fundamentals, Threat Intelligence Analyst, SOC Level 1"></picture></a>
